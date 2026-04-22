@@ -16,6 +16,17 @@ bun install
 bun run src/index.ts
 ```
 
+## Live Demo
+
+```sh
+bun install
+bun run live
+```
+
+That example runs a joined SQL query and uses the Streams live `/touch/*`
+system with exact fine watch keys, while suppressing unchanged results if the
+live layer produces a conservative wakeup.
+
 The app prints:
 
 - a `npx prisma studio --url="..."` command for the Postgres connection after the demo completes

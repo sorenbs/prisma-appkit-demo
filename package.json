@@ -5,12 +5,14 @@
   "scripts": {
     "build": "bun run build-compute.ts",
     "dev": "bun run src/index.ts",
+    "live": "bun run live-demo.ts",
     "start": "bun run src/index.ts"
   },
   "dependencies": {
     "@durable-streams/client": "0.2.3",
     "@durable-streams/state": "0.2.5",
     "@prisma/dev": "0.24.7",
+    "@prisma/streams-local": "0.1.6",
     "@tanstack/db": "0.6.5",
     "postgres": "3.4.8"
   },

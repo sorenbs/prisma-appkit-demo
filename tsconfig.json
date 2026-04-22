@@ -9,5 +9,5 @@
     "target": "ESNext",
     "types": ["bun", "node"]
   },
-  "include": ["src/**/*.ts", "build-compute.ts"]
+  "include": ["src/**/*.ts", "build-compute.ts", "live-demo*.ts", "*.d.ts"]
 }

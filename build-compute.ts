@@ -44,13 +44,11 @@ console.log("[build] done");
 
 async function copyStreamsTouchRuntimeAssets(outputDir: string): Promise<void> {
   const require = createRequire(import.meta.url);
-  const prismaDevPackagePath = require.resolve("@prisma/dev/package.json");
-  const prismaDevRequire = createRequire(prismaDevPackagePath);
-  const streamsLocalPackagePath = prismaDevRequire.resolve(
+  const streamsLocalPackagePath = require.resolve(
     "@prisma/streams-local/package.json",
   );
   const streamsLocalRoot = dirname(streamsLocalPackagePath);
-  const betterResultPackagePath = prismaDevRequire.resolve(
+  const betterResultPackagePath = require.resolve(
     "better-result/package.json",
   );
   const betterResultRoot = dirname(betterResultPackagePath);
